@@ -1,0 +1,12 @@
+services:
+  validator_standalone:
+    platform: linux/amd64
+    container_name: validator_standalone
+    image: "xrpllabsofficial/xrpld"
+    ports:
+      - "8001:80"
+      - "5006:5005"
+      - "4001:6006"
+      - "9001:51235"
+    volumes:
+      - ./validator_standalone/config:/config/
